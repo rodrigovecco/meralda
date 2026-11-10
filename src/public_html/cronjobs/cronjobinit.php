@@ -1,7 +1,6 @@
 <?php
 
 //ini_set('display_errors', 1);
-error_reporting(E_ALL ^ E_NOTICE);
 
 include dirname(dirname(__FILE__))."/init.php";
 function mw_exec_cron_job_on_file($file){
